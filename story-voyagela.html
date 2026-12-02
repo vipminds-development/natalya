@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Featured Profile · VoyageLA — Meet Natalya Berikzhan of Aeroprivate." />
+  <title>Meet Natalya Berikzhan of Aeroprivate | Natalya Berikzhan</title>
+  <link rel="icon" href="./favicon.png" type="image/png" />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <header class="site-header scrolled" id="siteHeader">
+    <div class="container nav">
+      <a class="brand" href="index.html" aria-label="Natalya Berikzhan home">
+        <img src="./images/Natalya main.png" alt="Natalya Berikzhan" />
+      </a>
+      <button class="menu-button" type="button" aria-label="Open navigation" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-links">
+        <li><a href="index.html#about">Profile</a></li>
+        <li><a href="index.html#approach">Approach</a></li>
+        <li><a href="index.html#aeroprivate">AeroPrivate</a></li>
+        <li><a href="index.html#editorial">Editorial</a></li>
+        <li><a href="index.html#contact">Connect</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <main>
+    <section class="section-pad article-hero">
+      <div class="container">
+        <div class="article-label reveal visible">Featured Profile · VoyageLA</div>
+        <h1 class="article-title reveal visible">Meet Natalya Berikzhan of Aeroprivate.</h1>
+        <div class="article-meta reveal visible"><span>Local Stories</span><span>April 13, 2026</span></div>
+        <img class="article-image reveal visible" src="./images/Natalya-3.jpeg" alt="Natalya Berikzhan" />
+        <div class="article-body reveal visible">
+          <p>Today we'd like to introduce you to Natalya Berikzhan.</p>
+
+          <p class="question">Hi Natalya, so excited to have you with us today. What can you tell us about your story?</p>
+          <p>I started my career in private aviation, working closely with high-net-worth individuals and understanding the nuances of luxury travel and access. That experience naturally evolved into building deeper relationships with investors and founders, which led me into venture capital and deal structuring.</p>
+          <p>Today, I operate at the intersection of private aviation, capital, and curated experiences — connecting people, opportunities, and capital in a very intentional way. It's been an organic journey shaped by relationships, instinct, and a strong focus on positioning myself in rooms where meaningful conversations happen.</p>
+
+          <p class="question">We all face challenges, but looking back would you describe it as a relatively smooth road?</p>
+          <p>It hasn't been a straight line. Breaking into spaces that are traditionally relationship-driven and often male-dominated required resilience and a lot of patience. There were moments where I had to prove myself more than once, and times when opportunities didn't materialize despite strong effort.</p>
+          <p>But those challenges shaped my approach — more selective, more strategic, and ultimately more confident in the value I bring. I've learned that consistency and positioning matter just as much as talent.</p>
+
+          <p class="question">Thanks – so what else should our readers know about Aeroprivate?</p>
+          <p>Aeroprivate is a private aviation and advisory platform focused on delivering seamless, high-touch experiences for a very select clientele. We specialize in private jet charter, aircraft acquisitions, and strategic aviation solutions tailored to investors, founders, and executives.</p>
+          <p>What sets us apart is not just access — but curation. We operate with a deep understanding of our clients' lifestyles and business needs, ensuring every experience feels effortless, discreet, and elevated.</p>
+          <p>I'm most proud of the trust we've built. Our brand is rooted in relationships, not transactions. Clients come to us not only for flights, but because they value the discretion, taste, and precision we bring to every detail.</p>
+
+          <p class="question">Can you talk to us a bit about the role of luck?</p>
+          <p>I believe luck is often a reflection of preparation meeting the right environment. Of course, timing and chance play a role — but being ready to recognize and act on opportunities is what truly makes the difference.</p>
+          <p>Some of the most pivotal moments in my career came from being in the right room — but staying in that room required consistency, trust, and follow-through. So while luck may open the door, it's discipline and relationships that keep it open.</p>
+        </div>
+        <div class="article-back reveal visible">
+          <a class="button ghost" href="index.html#editorial">Back to Editorial</a>
+        </div>
+      </div>
+    </section>
+
+    <div class="container">
+      <footer>
+        <div class="footer-grid">
+          <img class="footer-logo" src="./images/Natalya main.png"/>
+          <div class="footer-meta">© <span id="year"></span> Natalya Berikzhan · All rights reserved</div>
+        </div>
+      </footer>
+    </div>
+  </main>
+
+  <script>
+    const menuButton = document.querySelector('.menu-button');
+    const navLinks = document.querySelectorAll('.nav-links a');
+
+    menuButton.addEventListener('click', () => {
+      const open = document.body.classList.toggle('menu-open');
+      menuButton.setAttribute('aria-expanded', String(open));
+      menuButton.setAttribute('aria-label', open ? 'Close navigation' : 'Open navigation');
+    });
+
+    navLinks.forEach(link => link.addEventListener('click', () => {
+      document.body.classList.remove('menu-open');
+      menuButton.setAttribute('aria-expanded', 'false');
+      menuButton.setAttribute('aria-label', 'Open navigation');
+    }));
+
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>

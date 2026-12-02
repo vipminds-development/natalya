@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Cover Story — Natalya Berikzhan is where access, capital, and opportunity intersect." />
+  <title>Natalya Berikzhan Is Where Access, Capital, and Opportunity Intersect | Natalya Berikzhan</title>
+  <link rel="icon" href="./favicon.png" type="image/png" />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <header class="site-header scrolled" id="siteHeader">
+    <div class="container nav">
+      <a class="brand" href="index.html" aria-label="Natalya Berikzhan home">
+        <img src="./images/Natalya main.png" alt="Natalya Berikzhan" />
+      </a>
+      <button class="menu-button" type="button" aria-label="Open navigation" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-links">
+        <li><a href="index.html#about">Profile</a></li>
+        <li><a href="index.html#approach">Approach</a></li>
+        <li><a href="index.html#aeroprivate">AeroPrivate</a></li>
+        <li><a href="index.html#editorial">Editorial</a></li>
+        <li><a href="index.html#contact">Connect</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <main>
+    <section class="section-pad article-hero">
+      <div class="container">
+        <div class="article-label reveal visible">Cover Story</div>
+        <h1 class="article-title reveal visible">Natalya Berikzhan is where access, capital, and opportunity intersect.</h1>
+        <div class="article-meta reveal visible"><span>Local Stories</span><span>January 18, 2026</span></div>
+        <img class="article-image reveal visible" src="./images/natalya-6.jpeg" alt="Natalya Berikzhan" />
+        <div class="article-body reveal visible">
+          <p>From private aviation to high-level deal making, she's redefining what it means to move in the right circles, and at the right time. <em>Natalya Berikzhan</em> doesn't just move people across the world — she moves opportunities with them.</p>
+
+          <h2>More Than Private Aviation</h2>
+          <p>What began in private aviation quickly evolved into something far more layered. Today, her work sits at the intersection of travel, capital, and high-level relationships, where timing and access matter just as much as resources. Rather than operating as a traditional broker, she has built a reputation as a connector — someone who understands not only what her clients ask for, but what actually moves them forward.</p>
+          <p>Private aviation is often reduced to aesthetics from the outside, but in her world, it functions as a strategic advantage. The clients she works with are not flying private for the experience — they are doing it for control. When schedules are tight and decisions are time-sensitive, the ability to move freely becomes essential. More importantly, those flights create a rare kind of environment. Removed from distractions, they become spaces where conversations go deeper, where deals take shape, and where partnerships begin organically.</p>
+
+          <h2>Redefining Access</h2>
+          <p>That shift also speaks to how the idea of access has changed. It is no longer defined by luxury alone, but by proximity. Being close to the right people, the right information, and the right opportunities before they reach the broader market has become far more valuable than simply having the means to participate. In that sense, access is built on trust, not visibility.</p>
+          <p>Natalya's approach is rooted in that understanding. Trust, especially at this level, is not immediate. It is built through consistency, discretion, and clarity. Her clients rely on her judgment as much as her network, knowing that every introduction she makes is considered and intentional. In an environment where information is sensitive and time is limited, that level of reliability becomes a defining factor.</p>
+          <blockquote class="large-quote">"Access today isn't about luxury, it's about proximity."<cite>— NB</cite></blockquote>
+
+          <h2>How Global Leaders Are Moving</h2>
+          <p>Through her work, she has also gained a clear perspective on how global leaders are positioning themselves today. There is a strong emphasis on being early, whether that is in emerging technologies, infrastructure, or private markets. Areas like artificial intelligence, aerospace, and energy continue to attract attention, alongside more traditional investments such as real estate.</p>
+          <p>What connects these choices is a long-term mindset, one that prioritizes influence and sustainability over quick returns.</p>
+
+          <h2>The Power of the Right Connection</h2>
+          <p>At the core of her work is a disciplined approach to connection. She does not believe in making introductions for the sake of expanding a network. Instead, she focuses on alignment. Understanding what people actually need, beyond what they initially express, allows her to create connections that last.</p>
+          <p>She also places strong value on character. The relationships that remain over time are built on trust, respect, and a shared vision beyond a single deal.</p>
+
+          <h2>Luxury Meets Control</h2>
+          <p>Mobility plays a central role in all of it. The people she works with operate globally by default. Moving between cities and continents is not the exception — it is the rhythm. Opportunities are no longer tied to a single geography, and staying close to them requires both flexibility and awareness.</p>
+          <p>Her personal brand reflects the environment she operates in, but it is grounded in intention rather than image. There is a balance between polish and control, between presence and professionalism. In high-stakes rooms, confidence comes less from trying to impress and more from being prepared and clear. That is what allows her to navigate complex situations without overcomplicating them.</p>
+          <blockquote class="large-quote">"Private aviation isn't about experience, it's about control."<cite>— NB</cite></blockquote>
+
+          <h2>What's Next</h2>
+          <p>Looking ahead, her focus is shifting toward building something more expansive. Instead of centering her work around individual transactions, she is moving into a space where she can bring together capital, ideas, and people earlier in the process. Aviation remains a key part of that ecosystem, but it is no longer the endpoint. It is the entry point.</p>
+          <p>Natalya Berikzhan represents a new kind of operator, one who understands that in today's landscape, access is not about what you have, but about where you stand and who you can bring with you.</p>
+        </div>
+        <div class="article-back reveal visible">
+          <a class="button ghost" href="index.html#editorial">Back to Editorial</a>
+        </div>
+      </div>
+    </section>
+
+    <div class="container">
+      <footer>
+        <div class="footer-grid">
+          <img class="footer-logo" src="./images/Natalya main.png"/>
+          <div class="footer-meta">© <span id="year"></span> Natalya Berikzhan · All rights reserved</div>
+        </div>
+      </footer>
+    </div>
+  </main>
+
+  <script>
+    const menuButton = document.querySelector('.menu-button');
+    const navLinks = document.querySelectorAll('.nav-links a');
+
+    menuButton.addEventListener('click', () => {
+      const open = document.body.classList.toggle('menu-open');
+      menuButton.setAttribute('aria-expanded', String(open));
+      menuButton.setAttribute('aria-label', open ? 'Close navigation' : 'Open navigation');
+    });
+
+    navLinks.forEach(link => link.addEventListener('click', () => {
+      document.body.classList.remove('menu-open');
+      menuButton.setAttribute('aria-expanded', 'false');
+      menuButton.setAttribute('aria-label', 'Open navigation');
+    }));
+
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
